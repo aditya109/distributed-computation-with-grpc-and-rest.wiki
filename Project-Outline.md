@@ -1,10 +1,10 @@
 To create a distributed processing system of matrix calculations, capable of auto-scaling workers which at the same time has client-interactive REST interface.
 
-- [ ] REST Interface
-- [ ] gRPC Server
-- [ ] gRPC Scaling 
-- [ ] gRPC Deadline Foot-printing and Scaling
-- [ ] Code Style and Readability(optional)
+- [x] REST Interface
+- [x] gRPC Server
+- [x] gRPC Scaling 
+- [x] gRPC Deadline Foot-printing and Scaling
+- [x] Code Style and Readability(optional)
 
 - A REST interface which allows matrices to be uploaded as files. 
 
