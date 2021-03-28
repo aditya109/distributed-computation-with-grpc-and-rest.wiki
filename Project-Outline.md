@@ -1,5 +1,3 @@
-# Project Outline
-
 To create a distributed processing system of matrix calculations, capable of auto-scaling workers which at the same time has client-interactive REST interface.
 
 - [ ] REST Interface
